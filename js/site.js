@@ -82,7 +82,7 @@
       "ct.k2": "إيميل",
       "ct.k3": "المكان",
       "ct.v3": "كفر الشيخ، مصر",
-      "foot.copy": "© 2026 محمد جمال إدريس",
+      "foot.copy": "© 2026",
       "foot.brand": "ألفا للاستزراع المائي ومعالجة المياه"
     },
 
@@ -168,7 +168,7 @@
       "ct.k2": "Email",
       "ct.k3": "Location",
       "ct.v3": "Kafr El-Sheikh, Egypt",
-      "foot.copy": "© 2026 Mohamed Gamal Edris",
+      "foot.copy": "© 2026",
       "foot.brand": "Alpha for Aquaculture & Water Treatment"
     }
   };
