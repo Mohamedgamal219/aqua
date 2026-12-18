@@ -82,8 +82,7 @@
       "ct.k2": "إيميل",
       "ct.k3": "المكان",
       "ct.v3": "كفر الشيخ، مصر",
-      "foot.copy": "© 2026",
-      "foot.brand": "ألفا للاستزراع المائي ومعالجة المياه"
+      "foot.copy": "© 2026"
     },
 
     en: {
@@ -168,8 +167,7 @@
       "ct.k2": "Email",
       "ct.k3": "Location",
       "ct.v3": "Kafr El-Sheikh, Egypt",
-      "foot.copy": "© 2026",
-      "foot.brand": "Alpha for Aquaculture & Water Treatment"
+      "foot.copy": "© 2026"
     }
   };
 
